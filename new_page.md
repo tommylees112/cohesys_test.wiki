@@ -32,3 +32,6 @@ class Agent(size, age, weight):
 
 ## We can also add links:
 [This is a link to home](https://github.com/tommylees112/cohesys_test/wiki)
+
+[HELP](https://help.github.com/articles/about-github-wikis/)
+
